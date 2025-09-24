@@ -1,0 +1,20 @@
+﻿@model List<CLIENTE.Models.Producto>
+
+<h2 class="mb-4">Lista de Productos</h2>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    @foreach (var producto in Model.Take(12)) 
+    {
+        <div class="col">
+            <div class="card shadow-sm h-100">
+                <img src="@producto.Image" class="card-img-top" alt="@producto.Title" style="height:200px; object-fit:contain;" />
+                <div class="card-body">
+                    <h5 class="card-title">@producto.Title</h5>
+                    <p class="card-text">@producto.Description.Substring(0, Math.Min(producto.Description.Length, 80))...</p>
+                    <p class="fw-bold">$@producto.Price</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+no me 

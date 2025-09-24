@@ -1,0 +1,17 @@
+﻿@model List<CLIENTE.Models.VehiculoMake>
+
+<h2 class="mb-4">Marcas de Vehículos</h2>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    @foreach (var marca in Model.Take(30))  
+    {
+        <div class="col">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title">ID: @marca.Make_ID</h5>
+                    <p class="card-text">@marca.Make_Name</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>
